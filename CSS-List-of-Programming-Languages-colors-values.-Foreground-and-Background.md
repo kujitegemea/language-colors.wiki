@@ -1,3 +1,30 @@
+## Installation 
+
+Add the style-sheet from the repository page. 
+
+```html
+<link rel="stylesheet" href="https://quickutils.github.io/language-color/language-colors.css"> 
+```
+
+Load the style-sheet from within another css file 
+
+```css
+@import url("https://quickutils.github.io/language-color/language-colors.css");
+```
+
+## Usage
+
+Set as foreground color 
+
+```html
+<span class=".color-c">this is the color of C</span>
+```
+
+Set as background color 
+
+```html
+<span class=".bg-color-c">this is the background color of C</span>
+```
 
 ## Foreground Colors
 
