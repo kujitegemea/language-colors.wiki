@@ -3,13 +3,13 @@
 Add the style-sheet from the repository page. 
 
 ```html
-<link rel="stylesheet" href="https://quickutils.github.io/language-color/language-colors.css"> 
+<link rel="stylesheet" href="https://quickutils.github.io/language-colors/language-colors.css"> 
 ```
 
 Load the style-sheet from within another css file 
 
 ```css
-@import url("https://quickutils.github.io/language-color/language-colors.css");
+@import url("https://quickutils.github.io/language-colors/language-colors.css");
 ```
 
 ## Usage
